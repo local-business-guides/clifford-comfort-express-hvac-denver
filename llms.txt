@@ -14,8 +14,8 @@
 - Heating contractor
 
 ## Guides
-- [HVAC Contractor Denver CO for Home Comfort](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/hvac-contractor-denver-co/): HVAC Contractor Denver CO for installation, repair, and maintenance guidance in Denver. Call Clifford Comfort Express HVAC to discuss your next step.
 - [hvac contractor denver: Prepare for HVAC Service](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/hvac-contractor-denver/): Find an hvac contractor denver homeowners can call for heating, cooling, installation, and repair help. Contact Clifford Comfort Express HVAC today.
+- [HVAC Contractor Denver CO for Home Comfort](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/hvac-contractor-denver-co/): HVAC Contractor Denver CO for installation, repair, and maintenance guidance in Denver. Call Clifford Comfort Express HVAC to discuss your next step.
 - [Find an hvac contractor near me in Denver](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/hvac-contractor-near-me/): Need an hvac contractor near me? Get heating and cooling installation, repair, and maintenance in Denver. Call Clifford Comfort Express HVAC today.
 - [Heating contractor Denver homeowners can call](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/heating-contractor-denver/): Need a heating contractor Denver residents can reach? Get help with heating installation, repair, and maintenance in Denver. Call Clifford Comfort Express HVA
 - [Air Conditioning Contractor Denver Homeowners Can Call](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/air-conditioning-contractor-denver/): Need cooling help? Choose an air conditioning contractor Denver homeowners can contact for installation, repairs, or upkeep. Call Clifford Comfort Express HVA
@@ -25,6 +25,9 @@
 - [Trusted HVAC Contractor Denver Homeowners Can Call](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/trusted-hvac-contractor-denver/): A trusted hvac contractor Denver can help plan repairs, installation, or maintenance. Get practical service for your property in Denver; call Clifford Comfort
 - [Commercial HVAC Contractor Denver Businesses Can Contact](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/commercial-hvac-contractor-denver/): A commercial hvac contractor Denver can help organize system repairs, installation, and maintenance for your business. Call Clifford Comfort Express HVAC toda
 
+## Newsroom
+- [New HVAC Guide Gives Denver Property Owners a Starting Point](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/news/2026-12-03-new-hvac-guide-gives-denver-property-owners-a/): Clifford Comfort Express HVAC has published a Denver HVAC guide, with a related YouTube video, podcast episode and SoundCloud audio version. (2026-12-03)
+
 ## Pages
 - [HVAC Contractor in Denver, Colorado](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/): Get heating and cooling support for your home or business from a local Denver HVAC team. Call +1720-770-8700.
 - [About Clifford Comfort Express HVAC](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/about/): About Clifford Comfort Express HVAC, Denver.
@@ -32,4 +35,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/news/rss.xml)
 - [Main resource site](https://clifford-comfort-express-hvac.localwebsites.chatgpt.site)
