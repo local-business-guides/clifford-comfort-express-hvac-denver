@@ -26,6 +26,7 @@
 - [Commercial HVAC Contractor Denver Businesses Can Contact](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/commercial-hvac-contractor-denver/): A commercial hvac contractor Denver can help organize system repairs, installation, and maintenance for your business. Call Clifford Comfort Express HVAC toda
 
 ## Newsroom
+- [Denver Homeowners Can Explore Clifford Comfort Express HVAC's Local Search Guide](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/news/2026-12-03-denver-homeowners-can-explore-clifford-comfort/): Clifford Comfort Express HVAC has released a guide and companion media for Denver readers looking into local heating and cooling services. (2026-12-03)
 - [New HVAC Guide Gives Denver Property Owners a Starting Point](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/news/2026-12-03-new-hvac-guide-gives-denver-property-owners-a/): Clifford Comfort Express HVAC has published a Denver HVAC guide, with a related YouTube video, podcast episode and SoundCloud audio version. (2026-12-03)
 
 ## Pages
@@ -36,4 +37,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/clifford-comfort-express-hvac-denver/news/rss.xml)
-- [Main resource site](https://clifford-comfort-express-hvac.localwebsites.chatgpt.site/news/)
+- [Main resource site](https://clifford-comfort-express-hvac.localwebsites.chatgpt.site/news/2026-12-03-denver-residents-get-a-new-hvac-contractor-guide-and/)
